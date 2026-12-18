@@ -290,7 +290,7 @@ Bb  → B 组差分
 
 ## 📦 下载
 
-当前公开版本：**差分合成工具 V4.6**
+当前公开版本：**差分合成工具 V4.11**
 
 ➡️ **[前往 Releases 下载](https://github.com/ex55kk/GalGameCG/releases/latest)**
 
