@@ -8,7 +8,7 @@
 
 **GalGameCG** 是一个用于 GalGame CG / 人物差分合成的 Windows 工具，提供自动合成、半自动合成与手动调整等多种模式，主要用于处理 KRKR / PSB / PIMG 资源以及部分 Unity 游戏的差分资源。
 
-- 📦 最新版本：**V4.6**
+- 📦 最新版本：**V4.11**
 - ⬇️ [下载最新版](https://github.com/ex55kk/GalGameCG/releases/latest)
 - 📖 [Bilibili 教程 / 原专栏](https://www.bilibili.com/opus/1150951768201363491)(已删除，原因你懂的()
 - 🧰 PIMG / PSB 解包推荐：[FreeMote](https://github.com/UlyssesWu/FreeMote/releases)
